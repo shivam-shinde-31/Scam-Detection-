@@ -1,73 +1,88 @@
-CYBER SAFETY BUDDY - KNOWLEDGE BASE
+Cyber Safety Buddy - Knowledge Base
 Student prototype document. General guidance only. It cannot confirm that any message is real or fake.
 When unsure, contact the bank or organisation using the number on its official website or the back of your card.
-
 1. GOLDEN RULES
-- Never share your UPI PIN, ATM PIN, card CVV, OTP, password or net banking details with anyone.
-- You never need to enter a UPI PIN to RECEIVE money.
-- Banks and government offices do not ask for OTP or PIN by phone, SMS or chat.
-- Do not click links or install apps sent by unknown people.
-- Do not act in a hurry. Scammers create fear and urgency.
-- Do not trust caller ID, logos or profile photos. They can be faked.
-- Take time and talk to a family member or the bank before acting.
-
+Never share your UPI PIN, ATM PIN, card CVV, OTP, password or net banking details with anyone.
+You never need to enter a UPI PIN to RECEIVE money.
+Banks and government offices do not ask for OTP or PIN by phone, SMS or chat.
+Do not click links or install apps sent by unknown people.
+Do not act in a hurry. Scammers create fear and urgency.
+Do not trust caller ID, logos or profile photos. They can be faked.
+Take time and talk to a family member or the bank before acting.
 2. COMMON SCAM TYPES AND WARNING SIGNS
-
 2.1 Fake KYC or account blocked message
-- Message says your bank account, wallet or SIM will be blocked unless you update KYC now.
-- Contains a link or a phone number to call.
-- Warning signs: urgency, spelling mistakes, a link that does not match the official bank website.
-
+Message says your bank account, wallet or SIM will be blocked unless you update KYC now.
+Contains a link or a phone number to call.
+Warning signs: urgency, spelling mistakes, a link that does not match the official bank website.
 2.2 OTP or "customer care" call
-- Caller claims to be from a bank, courier, electricity board or telecom company and asks for an OTP.
-- Warning signs: asks for OTP, PIN or CVV; asks you to install a screen sharing app.
-
+Caller claims to be from a bank, courier, electricity board or telecom company and asks for an OTP.
+Warning signs: asks for OTP, PIN or CVV; asks you to install a screen sharing app.
 2.3 Fake UPI refund or "wrong payment" scam
-- Someone says they sent money by mistake and asks you to return it, or asks you to approve a collect request.
-- Warning signs: a request to PAY when you expected to RECEIVE; pressure to approve quickly.
-- Check your own bank or UPI app, not a screenshot.
-
+Someone says they sent money by mistake and asks you to return it, or asks you to approve a collect request.
+Warning signs: a request to PAY when you expected to RECEIVE; pressure to approve quickly.
+Check your own bank or UPI app, not a screenshot.
 2.4 Fake job or work-from-home offer
-- Offers high pay for simple tasks such as liking videos or rating products.
-- Asks for a registration fee, deposit or "task unlock" payment.
-- Warning signs: money asked before work; contact only by messaging apps; unrealistic pay.
-
+Offers high pay for simple tasks such as liking videos or rating products.
+Asks for a registration fee, deposit or "task unlock" payment.
+Warning signs: money asked before work; contact only by messaging apps; unrealistic pay.
 2.5 Lottery, prize or gift scam
-- Message says you won a prize and must pay a fee or share bank details to claim it.
-- Warning signs: you never entered a contest; fees to receive a prize.
-
+Message says you won a prize and must pay a fee or share bank details to claim it.
+Warning signs: you never entered a contest; fees to receive a prize.
 2.6 Parcel, courier or customs scam
-- Caller or message says a parcel in your name has illegal items, or a delivery fee is due.
-- May threaten arrest or ask for a payment to avoid trouble.
-- Warning signs: threats, "digital arrest" claims, video calls from people in uniform demanding money.
-- Real police and agencies do not arrest people over a video call or take payment this way.
-
+Caller or message says a parcel in your name has illegal items, or a delivery fee is due.
+May threaten arrest or ask for a payment to avoid trouble.
+Warning signs: threats, "digital arrest" claims, video calls from people in uniform demanding money.
+Real police and agencies do not arrest people over a video call or take payment this way.
 2.7 Investment or trading scam
-- Promises guaranteed high returns, often through messaging groups or fake trading apps.
-- Warning signs: guaranteed profit, pressure to invest more, difficulty withdrawing money.
-
+Promises guaranteed high returns, often through messaging groups or fake trading apps.
+Warning signs: guaranteed profit, pressure to invest more, difficulty withdrawing money.
 2.8 Loan app scam
-- Quick loan apps ask for access to contacts, photos and messages, then harass or threaten.
-- Warning signs: access to contacts and gallery; very high charges; threats to share your data.
-
+Quick loan apps ask for access to contacts, photos and messages, then harass or threaten.
+Warning signs: access to contacts and gallery; very high charges; threats to share your data.
 2.9 QR code scam
-- Scanning a QR code is only needed to PAY, not to RECEIVE money.
-- Someone says you will receive money if you scan a QR code or enter your PIN. This is a scam.
-
+Scanning a QR code is only needed to PAY, not to RECEIVE money.
+Someone says you will receive money if you scan a QR code or enter your PIN. This is a scam.
 2.10 Fake customer care number
-- Numbers found through search results or social media pages that look official.
-- Use the official website or app of the company to find the real support number.
-
+Numbers found through search results or social media pages that look official.
+Use the official website or app of the company to find the real support number.
 2.11 Social media impersonation
-- A friend or relative's account messages you asking for urgent money.
-- Call the person on their normal number to confirm before sending anything.
-
+A friend or relative's account messages you asking for urgent money.
+Call the person on their normal number to confirm before sending anything.
+2.12 Online shopping and fake seller scam
+Very cheap offers on fake websites or social media pages, or buyers and sellers on resale sites who ask for advance payment or ask you to scan a QR
+code.
+Warning signs: price too good to be true, only advance payment, no return policy, new website with no contact details, "I will send you money, scan this
+QR".
+2.13 Romance or friendship scam
+Someone you met online builds trust quickly, then asks for money for an emergency, a gift, a customs fee or an investment.
+Warning signs: refuses video calls, claims to live abroad, talks about love very fast, keeps asking for money.
+2.14 Blackmail with private photos or videos (sextortion)
+A friendly stranger moves a chat to a video call, records private images, then threatens to share them with family or contacts unless you pay.
+Warning signs: sudden friendly stranger, push for a video call, threats and deadlines.
+2.15 Tech support and remote access scam
+A pop-up or call says your phone or computer has a virus or your bank account is hacked, and asks you to install a remote access or screen sharing app.
+Warning signs: fear messages, a number to call from a pop-up, requests to install an app or share an access code.
+2.16 Fake electricity, gas or bill disconnection message
+A message says your power or connection will be cut tonight unless you call a number, update details or pay.
+Warning signs: threat of immediate disconnection, a personal mobile number, a link or app to install.
+2.17 Credit limit increase or card upgrade call
+A caller offers a higher limit or a free upgrade and asks for your card number, CVV or OTP.
+Warning signs: asks for card details or OTP. Banks do not ask for these on a call.
+2.18 Fake refund, tax or government scheme message
+A message claims a tax refund, subsidy or scheme benefit and asks you to click a link or enter bank details.
+Warning signs: link is not on an official government website, urgency, a fee to receive the benefit.
+2.19 Voice or video call copying someone you know
+A call or video that looks or sounds like a relative, friend or boss asks for urgent money. AI tools can copy voices and faces.
+Warning signs: urgency, secrecy, a new number, an unusual payment method.
+Check by calling the person on their normal number or asking a question only they can answer.
+2.20 SIM swap fraud
+A scammer gets a duplicate SIM issued in your name so that your OTPs reach them.
+Warning signs: your phone suddenly loses network for a long time, messages about a SIM change, or bank alerts you do not recognise.
 3. RISK LEVELS
-- HIGH RISK: asks for OTP, PIN, password or CVV; demands money, fees or deposits; threats of arrest or blocking; link or app from an unknown source.
-- MEDIUM RISK: unexpected message with urgency or a link, but no direct request for secrets or money yet.
-- LOW RISK SIGNS: no request for money or secrets, and it matches something you started yourself. Still verify through official channels.
+HIGH RISK: asks for OTP, PIN, password or CVV; demands money, fees or deposits; threats of arrest or blocking; link or app from an unknown source.
+MEDIUM RISK: unexpected message with urgency or a link, but no direct request for secrets or money yet.
+LOW RISK SIGNS: no request for money or secrets, and it matches something you started yourself. Still verify through official channels.
 Never call a message "100% safe". Say the signs found and advise checking officially.
-
 4. WHAT TO DO IF YOU ALREADY CLICKED, SHARED OR PAID
 1. Stop talking to the person. Do not send more money.
 2. Call your bank immediately using the official number and ask to block cards, UPI or net banking.
@@ -78,73 +93,127 @@ Never call a message "100% safe". Say the signs found and advise checking offici
 7. Keep evidence: screenshots, phone numbers, transaction IDs, message text.
 8. Tell a family member or someone you trust.
 9. For a suspicious call or SMS, you can also check the government's Sanchar Saathi portal (sancharsaathi.gov.in) for reporting options.
-
 5. SAFE HABITS
-- Use a screen lock. Update your phone and apps.
-- Install apps only from the official app store.
-- Use different passwords for different accounts, and two-step verification.
-- Set transaction limits and alerts on your bank account.
-- Check the web address before entering any details. Look for the exact official name.
-- Do not use public Wi-Fi for banking.
-- Do not share Aadhaar, PAN or bank details in chats.
-- Tell older family members about these scams.
-
-6. QUICK ANSWERS TO COMMON QUESTIONS
-
+Use a screen lock. Update your phone and apps.
+Install apps only from the official app store.
+Use different passwords for different accounts, and two-step verification.
+Set transaction limits and alerts on your bank account.
+Check the web address before entering any details. Look for the exact official name.
+Do not use public Wi-Fi for banking.
+Do not share Aadhaar, PAN or bank details in chats.
+Turn on SMS and app alerts for every card and UPI transaction.
+In your bank app, switch off online or international card use when you do not need it.
+Keep your bank's official helpline numbers and your phone's IMEI number in a safe place.
+Use a screen lock or app lock on your UPI and banking apps.
+Tell older family members about these scams.
+6. LOST CARDS, PHONES AND ACCOUNT PROBLEMS
+Q: What should I do if I lose my ATM card or debit card, or it is stolen?
+A: Block the card immediately. Use your bank's mobile app, net banking, the official helpline number on the bank's website or the back of your card, or the
+bank's SMS blocking option. Then check your account for transactions you do not recognise and keep the blocking confirmation. Ask the bank for a new card.
+If money was taken, tell the bank at once, call 1930 and report at cybercrime.gov.in, and file a police complaint if the bank asks for it. Reporting quickly can
+limit your loss. RBI has rules on customer liability for unauthorised transactions, so ask your bank what applies to you.
+Q: What should I do if I lose my credit card?
+A: Block it at once through the bank's app or official helpline, and ask for a replacement. Check your statement for charges you did not make and report them
+to the bank straight away. Keep the complaint number the bank gives you.
+Q: Money was taken from my account or my card or UPI was used without my permission. What should I do?
+A: Call your bank immediately and block the card or UPI. Make a written or email complaint and note the complaint number. Call 1930 and report at
+cybercrime.gov.in. Keep SMS alerts, screenshots and transaction IDs. If the bank does not resolve your complaint, you can escalate to the RBI Ombudsman
+through the RBI complaint portal (cms.rbi.org.in).
+Q: I got an SMS about a transaction I did not make. What should I do?
+A: Do not reply and do not click any link in the message. Open your bank's official app or call the number on the bank's website to check. If the transaction is
+real, block your card or UPI and report it to the bank at once, then call 1930.
+Q: What should I do if my phone is lost or stolen?
+A: Call your mobile operator and ask to block the SIM. Block the phone through the Sanchar Saathi portal (sancharsaathi.gov.in); keep the phone's IMEI
+number ready (on the phone box or bill) and file a police complaint. Tell your bank to block UPI, net banking and linked cards. Change the passwords of your
+email and social media accounts. Use Find My Device or Find My iPhone to lock or erase the phone.
+Q: My SIM stopped working suddenly or my phone lost network for no reason. Is it a risk?
+A: It may be SIM swap fraud, so act quickly. Contact your mobile operator from another phone, check your bank account, ask your bank to block UPI and net
+banking, change your passwords, and call 1930 if you see unknown transactions.
+Q: What should I do if my WhatsApp, email or social media account is hacked?
+A: Use the platform's official recovery option and change your password. Turn on two-step verification and log out of all devices. Tell your contacts not to send
+money or click links from your account. Report the account to the platform. If money or blackmail is involved, call 1930.
+Q: Someone is blackmailing me with private photos or videos. What should I do?
+A: Do not pay and do not send more photos, because paying usually leads to more demands. Do not delete the chat. Keep screenshots, profile links and
+phone numbers. Block the person and report the profile to the platform. Call 1930 and report at cybercrime.gov.in. Tell someone you trust. You are the victim
+and it is not your fault.
+Q: How can I stay safe at an ATM?
+A: Cover the keypad when you enter your PIN. Look for a loose card slot, hidden camera or extra device. Do not accept help from strangers and do not let
+anyone watch. Never write your PIN on the card. Take your card and receipt. If your card gets stuck, call your bank's official number and not a number written
+on the machine. Prefer ATMs inside bank branches.
+Q: What should I do if someone misuses my Aadhaar or identity documents?
+A: Check the options on the official UIDAI website or the mAadhaar app, such as locking your biometrics and checking your authentication history. Do not
+share Aadhaar copies without need. If a loan, SIM or account was opened in your name, complain to the bank or operator, call 1930, report at
+cybercrime.gov.in and file a police complaint.
+7. QUICK ANSWERS TO COMMON QUESTIONS
 Q: What should I do if I shared my OTP?
-A: Call your bank immediately on its official number and ask to block your card, UPI and net banking. Then call the national cybercrime helpline 1930 and report at cybercrime.gov.in. Change your passwords and keep screenshots and message text as evidence. Do not share any more codes.
-
+A: Call your bank immediately on its official number and ask to block your card, UPI and net banking. Then call the national cybercrime helpline 1930 and
+report at cybercrime.gov.in. Change your passwords and keep screenshots and message text as evidence. Do not share any more codes.
 Q: What should I do if I shared my UPI PIN or card details?
-A: Call your bank at once and ask to block the card or UPI. Change your UPI PIN and passwords. Call 1930 and report at cybercrime.gov.in. Check your account for transactions you do not recognise.
-
+A: Call your bank at once and ask to block the card or UPI. Change your UPI PIN and passwords. Call 1930 and report at cybercrime.gov.in. Check your
+account for transactions you do not recognise.
 Q: What should I do if I already paid money to a scammer?
-A: Stop sending money. Call 1930 as soon as possible, because quick reporting can help with freezing the money. Tell your bank, report at cybercrime.gov.in, and keep the transaction ID, phone numbers and screenshots.
-
+A: Stop sending money. Call 1930 as soon as possible, because quick reporting can help with freezing the money. Tell your bank, report at cybercrime.gov.in,
+and keep the transaction ID, phone numbers and screenshots.
 Q: What should I do if I clicked a suspicious link?
-A: Do not enter any details on the page. Close it. If you entered a password or card details, change the password and call your bank. Run a security check on your phone and watch your account for unknown activity.
-
+A: Do not enter any details on the page. Close it. If you entered a password or card details, change the password and call your bank. Run a security check on
+your phone and watch your account for unknown activity.
 Q: What should I do if I installed an app a stranger asked me to install?
-A: Uninstall it right away and disconnect from the internet if possible. Do not open banking apps until the phone is checked. Call your bank, change passwords from a safe device, and report to 1930.
-
+A: Uninstall it right away and disconnect from the internet if possible. Do not open banking apps until the phone is checked. Call your bank, change passwords
+from a safe device, and report to 1930.
 Q: Is a message saying my KYC is expired or my account will be blocked real?
-A: It is high risk. Real banks do not ask you to update KYC through a link in an SMS or call. Do not click the link. Open your bank's official app or website, or visit the branch, to check.
-
+A: It is high risk. Real banks do not ask you to update KYC through a link in an SMS or call. Do not click the link. Open your bank's official app or website, or
+visit the branch, to check.
 Q: Someone says they sent me money by mistake and asks me to return it. Is it safe?
-A: Be careful. Check your own bank or UPI app to see if any money actually arrived. Do not trust a screenshot. Do not approve a collect request or return money until you have confirmed with your bank.
-
+A: Be careful. Check your own bank or UPI app to see if any money actually arrived. Do not trust a screenshot. Do not approve a collect request or return
+money until you have confirmed with your bank.
 Q: Do I need to enter my UPI PIN or scan a QR code to receive money?
 A: No. You never need a PIN or a QR scan to receive money. If someone asks you to do this, it is a scam.
-
 Q: A job offer asks me to pay a fee or deposit first. Is it genuine?
 A: It is high risk. Genuine employers do not ask for money before work. Be careful of very high pay for simple tasks like liking videos or rating products.
-
 Q: I got a message saying I won a lottery or prize and must pay a fee. Is it real?
 A: It is high risk. You cannot win a contest you did not enter, and real prizes do not need a fee or bank details.
-
 Q: Someone says a parcel in my name has illegal items or I must pay customs, or threatens arrest over a video call. Is it real?
-A: It is high risk. Real police and agencies do not arrest people over a video call or take payment this way. Do not pay and do not share details. Hang up and call 1930 if you feel threatened.
-
+A: It is high risk. Real police and agencies do not arrest people over a video call or take payment this way. Do not pay and do not share details. Hang up and
+call 1930 if you feel threatened.
 Q: A friend or relative messaged asking for urgent money. What should I do?
 A: Call them on their normal number first. Their account may have been hacked or copied.
-
 Q: A website or app promises guaranteed high returns on investment. Is it safe?
 A: It is high risk. No genuine investment can guarantee high profit. Be careful of group chats, pressure to add more money, and problems withdrawing.
-
 Q: Where do I report a cyber fraud?
-A: Call 1930, the national cybercrime helpline, and report at cybercrime.gov.in. Also inform your bank straight away. For suspicious calls or SMS you can also check the Sanchar Saathi portal (sancharsaathi.gov.in).
-
+A: Call 1930, the national cybercrime helpline, and report at cybercrime.gov.in. Also inform your bank straight away. For suspicious calls or SMS you can also
+check the Sanchar Saathi portal (sancharsaathi.gov.in).
 Q: How do I find a company's real customer care number?
 A: Use the official website or app of the company, or the number on the back of your card. Do not trust numbers from search results or social media pages.
-
-7. SAMPLE CASES
+Q: I found a very cheap product on a website or social media page. Is it safe to pay?
+A: Be careful. Check that the website is real, with a working address and phone number, and read independent reviews. Prefer cash on delivery or a trusted
+payment method. Do not pay in advance to a stranger, and do not scan a QR code to receive money.
+Q: Someone I met online asks me for money. What should I do?
+A: Do not send money to someone you have never met in person. Ask for a video call. Be careful if they refuse, claim an emergency or ask for a gift, customs
+fee or investment.
+Q: A caller or pop-up asks me to install an app so they can fix my phone or bank account. What should I do?
+A: Do not install it. Remote access and screen sharing apps let scammers see your screen and OTPs. Hang up, close the pop-up, and contact your bank or
+company through its official website or app. If you already installed it, uninstall it, call your bank and call 1930.
+Q: I got a message saying my electricity will be cut tonight unless I pay or call a number. Is it real?
+A: It is high risk. Do not call the number or click the link. Check your bill on the official website or app of your electricity provider.
+Q: A caller offers to increase my credit card limit and asks for my card details or OTP. Is it real?
+A: It is high risk. Banks do not ask for your card number, CVV or OTP on a call. Hang up and contact your bank through its official number.
+Q: I got a message about a tax refund or government subsidy with a link. Is it real?
+A: It is high risk. Do not click the link. Check on the official government website typed directly into the browser. Real benefits do not need a fee.
+Q: I got a call or video call from a relative or friend asking for urgent money. How do I check it is really them?
+A: Do not send money yet. Call the person on their normal number, or ask a question only they can answer. AI tools can copy voices and faces. Be extra
+careful when the caller says to keep it secret or uses a new number.
+8. SAMPLE CASES
 Case A: "Dear customer, your account will be blocked today. Update KYC at the link below."
 Risk: HIGH. Reason: urgency, link, account block threat. Do not click the link. Contact your bank through its official app or website.
-
 Case B: "Sir I sent Rs 5000 by mistake, please return it."
 Risk: MEDIUM to HIGH. Check your own bank app for any credit. If nothing arrived, do not send money.
-
 Case C: "Work from home, earn Rs 3000 daily, pay Rs 500 to start."
 Risk: HIGH. Reason: payment asked before work, unrealistic pay.
-
 Case D: "Your parcel has been held by customs. Pay Rs 2000 to release."
 Risk: HIGH. Reason: payment demand by message. Check the courier's official website or app.
+Case E: "Your electricity will be disconnected tonight. Call this number to update your bill."
+Risk: HIGH. Reason: threat and a personal number. Check your bill on the official site or app.
+Case F: "Hi, this is Rahul, my phone is lost. Send Rs 15000 to this number urgently."
+Risk: HIGH. Reason: new number, urgency, money request. Call Rahul on his normal number first.
+Case G: "I lost my debit card at the market. What should I do?"
+Not a scam. Block the card at once through your bank's app or official helpline, then check your account for unknown transactions
