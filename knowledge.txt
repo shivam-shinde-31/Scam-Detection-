@@ -1,0 +1,150 @@
+CYBER SAFETY BUDDY - KNOWLEDGE BASE
+Student prototype document. General guidance only. It cannot confirm that any message is real or fake.
+When unsure, contact the bank or organisation using the number on its official website or the back of your card.
+
+1. GOLDEN RULES
+- Never share your UPI PIN, ATM PIN, card CVV, OTP, password or net banking details with anyone.
+- You never need to enter a UPI PIN to RECEIVE money.
+- Banks and government offices do not ask for OTP or PIN by phone, SMS or chat.
+- Do not click links or install apps sent by unknown people.
+- Do not act in a hurry. Scammers create fear and urgency.
+- Do not trust caller ID, logos or profile photos. They can be faked.
+- Take time and talk to a family member or the bank before acting.
+
+2. COMMON SCAM TYPES AND WARNING SIGNS
+
+2.1 Fake KYC or account blocked message
+- Message says your bank account, wallet or SIM will be blocked unless you update KYC now.
+- Contains a link or a phone number to call.
+- Warning signs: urgency, spelling mistakes, a link that does not match the official bank website.
+
+2.2 OTP or "customer care" call
+- Caller claims to be from a bank, courier, electricity board or telecom company and asks for an OTP.
+- Warning signs: asks for OTP, PIN or CVV; asks you to install a screen sharing app.
+
+2.3 Fake UPI refund or "wrong payment" scam
+- Someone says they sent money by mistake and asks you to return it, or asks you to approve a collect request.
+- Warning signs: a request to PAY when you expected to RECEIVE; pressure to approve quickly.
+- Check your own bank or UPI app, not a screenshot.
+
+2.4 Fake job or work-from-home offer
+- Offers high pay for simple tasks such as liking videos or rating products.
+- Asks for a registration fee, deposit or "task unlock" payment.
+- Warning signs: money asked before work; contact only by messaging apps; unrealistic pay.
+
+2.5 Lottery, prize or gift scam
+- Message says you won a prize and must pay a fee or share bank details to claim it.
+- Warning signs: you never entered a contest; fees to receive a prize.
+
+2.6 Parcel, courier or customs scam
+- Caller or message says a parcel in your name has illegal items, or a delivery fee is due.
+- May threaten arrest or ask for a payment to avoid trouble.
+- Warning signs: threats, "digital arrest" claims, video calls from people in uniform demanding money.
+- Real police and agencies do not arrest people over a video call or take payment this way.
+
+2.7 Investment or trading scam
+- Promises guaranteed high returns, often through messaging groups or fake trading apps.
+- Warning signs: guaranteed profit, pressure to invest more, difficulty withdrawing money.
+
+2.8 Loan app scam
+- Quick loan apps ask for access to contacts, photos and messages, then harass or threaten.
+- Warning signs: access to contacts and gallery; very high charges; threats to share your data.
+
+2.9 QR code scam
+- Scanning a QR code is only needed to PAY, not to RECEIVE money.
+- Someone says you will receive money if you scan a QR code or enter your PIN. This is a scam.
+
+2.10 Fake customer care number
+- Numbers found through search results or social media pages that look official.
+- Use the official website or app of the company to find the real support number.
+
+2.11 Social media impersonation
+- A friend or relative's account messages you asking for urgent money.
+- Call the person on their normal number to confirm before sending anything.
+
+3. RISK LEVELS
+- HIGH RISK: asks for OTP, PIN, password or CVV; demands money, fees or deposits; threats of arrest or blocking; link or app from an unknown source.
+- MEDIUM RISK: unexpected message with urgency or a link, but no direct request for secrets or money yet.
+- LOW RISK SIGNS: no request for money or secrets, and it matches something you started yourself. Still verify through official channels.
+Never call a message "100% safe". Say the signs found and advise checking officially.
+
+4. WHAT TO DO IF YOU ALREADY CLICKED, SHARED OR PAID
+1. Stop talking to the person. Do not send more money.
+2. Call your bank immediately using the official number and ask to block cards, UPI or net banking.
+3. Call the national cybercrime helpline 1930 as soon as possible. Quick reporting can help with freezing money.
+4. Report on the national cybercrime portal: cybercrime.gov.in
+5. Change passwords, especially banking and email. Turn on two-step verification.
+6. Uninstall any app you were asked to install, and run a security check on your phone.
+7. Keep evidence: screenshots, phone numbers, transaction IDs, message text.
+8. Tell a family member or someone you trust.
+9. For a suspicious call or SMS, you can also check the government's Sanchar Saathi portal (sancharsaathi.gov.in) for reporting options.
+
+5. SAFE HABITS
+- Use a screen lock. Update your phone and apps.
+- Install apps only from the official app store.
+- Use different passwords for different accounts, and two-step verification.
+- Set transaction limits and alerts on your bank account.
+- Check the web address before entering any details. Look for the exact official name.
+- Do not use public Wi-Fi for banking.
+- Do not share Aadhaar, PAN or bank details in chats.
+- Tell older family members about these scams.
+
+6. QUICK ANSWERS TO COMMON QUESTIONS
+
+Q: What should I do if I shared my OTP?
+A: Call your bank immediately on its official number and ask to block your card, UPI and net banking. Then call the national cybercrime helpline 1930 and report at cybercrime.gov.in. Change your passwords and keep screenshots and message text as evidence. Do not share any more codes.
+
+Q: What should I do if I shared my UPI PIN or card details?
+A: Call your bank at once and ask to block the card or UPI. Change your UPI PIN and passwords. Call 1930 and report at cybercrime.gov.in. Check your account for transactions you do not recognise.
+
+Q: What should I do if I already paid money to a scammer?
+A: Stop sending money. Call 1930 as soon as possible, because quick reporting can help with freezing the money. Tell your bank, report at cybercrime.gov.in, and keep the transaction ID, phone numbers and screenshots.
+
+Q: What should I do if I clicked a suspicious link?
+A: Do not enter any details on the page. Close it. If you entered a password or card details, change the password and call your bank. Run a security check on your phone and watch your account for unknown activity.
+
+Q: What should I do if I installed an app a stranger asked me to install?
+A: Uninstall it right away and disconnect from the internet if possible. Do not open banking apps until the phone is checked. Call your bank, change passwords from a safe device, and report to 1930.
+
+Q: Is a message saying my KYC is expired or my account will be blocked real?
+A: It is high risk. Real banks do not ask you to update KYC through a link in an SMS or call. Do not click the link. Open your bank's official app or website, or visit the branch, to check.
+
+Q: Someone says they sent me money by mistake and asks me to return it. Is it safe?
+A: Be careful. Check your own bank or UPI app to see if any money actually arrived. Do not trust a screenshot. Do not approve a collect request or return money until you have confirmed with your bank.
+
+Q: Do I need to enter my UPI PIN or scan a QR code to receive money?
+A: No. You never need a PIN or a QR scan to receive money. If someone asks you to do this, it is a scam.
+
+Q: A job offer asks me to pay a fee or deposit first. Is it genuine?
+A: It is high risk. Genuine employers do not ask for money before work. Be careful of very high pay for simple tasks like liking videos or rating products.
+
+Q: I got a message saying I won a lottery or prize and must pay a fee. Is it real?
+A: It is high risk. You cannot win a contest you did not enter, and real prizes do not need a fee or bank details.
+
+Q: Someone says a parcel in my name has illegal items or I must pay customs, or threatens arrest over a video call. Is it real?
+A: It is high risk. Real police and agencies do not arrest people over a video call or take payment this way. Do not pay and do not share details. Hang up and call 1930 if you feel threatened.
+
+Q: A friend or relative messaged asking for urgent money. What should I do?
+A: Call them on their normal number first. Their account may have been hacked or copied.
+
+Q: A website or app promises guaranteed high returns on investment. Is it safe?
+A: It is high risk. No genuine investment can guarantee high profit. Be careful of group chats, pressure to add more money, and problems withdrawing.
+
+Q: Where do I report a cyber fraud?
+A: Call 1930, the national cybercrime helpline, and report at cybercrime.gov.in. Also inform your bank straight away. For suspicious calls or SMS you can also check the Sanchar Saathi portal (sancharsaathi.gov.in).
+
+Q: How do I find a company's real customer care number?
+A: Use the official website or app of the company, or the number on the back of your card. Do not trust numbers from search results or social media pages.
+
+7. SAMPLE CASES
+Case A: "Dear customer, your account will be blocked today. Update KYC at the link below."
+Risk: HIGH. Reason: urgency, link, account block threat. Do not click the link. Contact your bank through its official app or website.
+
+Case B: "Sir I sent Rs 5000 by mistake, please return it."
+Risk: MEDIUM to HIGH. Check your own bank app for any credit. If nothing arrived, do not send money.
+
+Case C: "Work from home, earn Rs 3000 daily, pay Rs 500 to start."
+Risk: HIGH. Reason: payment asked before work, unrealistic pay.
+
+Case D: "Your parcel has been held by customs. Pay Rs 2000 to release."
+Risk: HIGH. Reason: payment demand by message. Check the courier's official website or app.
